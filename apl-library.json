@@ -1,0 +1,20 @@
+{
+  "name": "requests_async",
+  "package": "requests-async",
+  "version": "1.0.0",
+  "title": "مكتبة requests_async — مكتبة requests_async للغة APL للغة APL",
+  "description": "مكتبة requests_async للغة APL. كلمات عربية للغة APL تلف حزمة requests_async.",
+  "entry": "requests_async_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "requests-async"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "requests_async"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-requests_async"
+}
